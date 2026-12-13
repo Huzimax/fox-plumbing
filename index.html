@@ -4,130 +4,167 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Fox Plumbing &amp; More | Sample website</title>
-<meta name="description" content="Locally owned, licensed and insured. We handle water heaters, drains and full remodels.">
+<title>Fox Plumbing &amp; More | Plumber in Lawrenceburg, TN (sample website)</title>
+<meta name="description" content="Water heaters, drains, repairs and bathroom remodels in Lawrenceburg and Lawrence County, Tennessee. Call (931) 292-0248.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700&family=Barlow:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
-:root{--ink:#1F2A30;--accent:#F47B20;--on:#1B1410;--sky:#DDECEF;--soil:#70695F;--deep:#24343B;--head:'Barlow Semi Condensed',Arial,sans-serif;--body:'Barlow',Arial,sans-serif;--pad:clamp(20px,5vw,72px)}
+:root{--ink:#191b1d;--red:#c4231a;--red-dark:#a31a12;--steel:#e9ecee;--line:#c9ced2;--muted:#4d555b;--pad:clamp(20px,5vw,72px);--gap:clamp(56px,8vw,104px)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-text-size-adjust:100%}
-h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+body{margin:0;background:#fff;color:var(--ink);font:400 1.0625rem/1.6 Archivo,Arial,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,.brand,.big{font-stretch:118%;font-weight:750;line-height:1.1;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.75rem,3.4vw,2.6rem)}
+h3{font-size:1.25rem;letter-spacing:-.01em}
 p{margin:0}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.sample{background:var(--ink);color:#fff;font-size:.875rem;padding:8px var(--pad);text-align:center}
-.wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
-.hero{background:var(--sky)}
-header{display:flex;align-items:center;justify-content:space-between;gap:20px;}
-header.wrap{padding-top:22px;padding-bottom:22px}
-.brand{font-family:var(--head);font-weight:700;font-size:1.25rem;line-height:1.15;text-decoration:none;max-width:17em}
-nav{display:flex;gap:26px;align-items:center}
+a{color:inherit;text-underline-offset:4px}
+img{display:block;width:100%;object-fit:cover}
+:focus-visible{outline:3px solid #1c6fb0;outline-offset:3px}
+.wrap{max-width:1280px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.sample{background:var(--steel);font-size:.875rem;line-height:1.4;padding:8px var(--pad);text-align:center}
+.btn{display:inline-block;background:var(--red);color:#fff;font:700 1.125rem/1.2 Archivo,Arial,sans-serif;padding:17px 26px;border:0;border-radius:4px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--red-dark)}
+
+header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:18px;padding-bottom:18px}
+.brand{font-size:1.3rem;text-decoration:none;white-space:nowrap}
+nav{display:flex;align-items:center;gap:30px}
 nav a{text-decoration:none;font-weight:600;white-space:nowrap}
-nav a:hover{text-decoration:underline;text-underline-offset:4px}
-.btn{display:inline-block;background:var(--accent);color:var(--on);font:700 1.125rem/1.2 var(--body);padding:16px 24px;border:0;border-radius:6px;text-decoration:none;cursor:pointer;white-space:nowrap}
-.btn:hover{filter:brightness(.92)}
-nav .btn{font-size:1rem;padding:12px 18px;font-weight:700}
-nav .btn:hover{text-decoration:none}
-.intro{padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(20px,3vw,36px)}
-h1{font-size:clamp(2.3rem,5.6vw,4.25rem);max-width:15em;letter-spacing:-.015em}
-.intro p{font-size:1.2rem;max-width:36em;margin-top:18px}
-.act{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:28px}
-.act .alt{font-weight:600;text-underline-offset:4px}
-.scene{overflow:hidden;line-height:0}
-.scene svg{width:100%;height:auto;display:block}
-.scene text{font:600 19px var(--body)}
-.services{position:relative;margin-top:-2px;background:var(--deep);color:#fff;padding:clamp(48px,7vw,88px) 0}
-h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
-.rows{margin:34px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
-.rows div{border-top:1px solid rgba(255,255,255,.35);padding:22px 0 28px}
-.rows dt{font-family:var(--head);font-weight:700;font-size:1.375rem;line-height:1.2}
-.rows dd{margin:8px 0 0;max-width:34em}
-.help{padding:clamp(48px,7vw,88px) 0}
-.split{display:grid;grid-template-columns:5fr 7fr;gap:32px 72px;align-items:start}
-.split>div>p{margin-top:16px;max-width:32em}
-.help ul,.help ol{margin:0;padding:0 0 0 1.3em;font-size:1.15rem}
-.help li{padding:0 0 18px 8px}
-.help li::marker{font-weight:700}
-.about{background:var(--sky);padding:clamp(48px,7vw,88px) 0}
-.towns{list-style:none;margin:0;padding:0;font-family:var(--head);font-weight:700;font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35}
-.contact{padding:clamp(48px,7vw,88px) 0}
-.big{display:inline-block;font-family:var(--head);font-weight:700;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.1;margin-top:18px;text-decoration-thickness:3px;text-underline-offset:6px;white-space:nowrap}
-address{font-style:normal;margin-top:20px}
-form{display:grid;gap:18px}
-label{display:grid;gap:6px;font-weight:600}
-input,select,textarea{font:400 1.0625rem/1.4 var(--body);color:var(--ink);padding:13px 14px;border:1.5px solid #7d868d;border-radius:6px;background:#fff;width:100%}
+nav a:not(.btn):hover{text-decoration:underline}
+nav .btn{font-size:1rem;padding:13px 18px}
+
+.hero{background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hero .txt{padding:clamp(44px,6.5vw,104px) clamp(24px,4vw,64px) clamp(44px,6.5vw,104px) max(var(--pad),calc((100vw - 1280px)/2 + var(--pad)))}
+.hero h1{font-size:clamp(2rem,3.7vw,3.5rem);line-height:1.04}
+.hero p{font-size:1.2rem;margin-top:22px;max-width:30em}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px;margin-top:32px}
+.act a:not(.btn){font-weight:600}
+.hero .pic{position:relative;min-height:380px}
+.hero .pic img{position:absolute;inset:0;height:100%;object-position:55% 50%}
+
+.services{padding:var(--gap) 0}
+.services .wrap>p{margin-top:14px;max-width:38em;color:var(--muted)}
+.cards{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.cards img{aspect-ratio:4/5;border-radius:4px}
+.cards h3{margin-top:18px}
+.cards p{margin-top:6px}
+
+.leak{background:var(--steel);padding:var(--gap) 0}
+.two{display:grid;grid-template-columns:5fr 7fr;gap:36px clamp(36px,6vw,88px);align-items:start}
+.two>div>p{margin-top:16px;max-width:30em}
+.leak ol{margin:0;padding:0;list-style:none;counter-reset:n}
+.leak li{counter-increment:n;display:grid;grid-template-columns:2.4rem 1fr;gap:12px;padding:18px 0;border-top:1px solid var(--line);font-size:1.125rem}
+.leak li:first-child{border-top:0;padding-top:0}
+.leak li::before{content:counter(n);font-weight:750;font-stretch:118%;font-size:1.5rem;line-height:1.2;color:var(--red)}
+
+.reviews{padding:var(--gap) 0}
+.reviews .two{align-items:center}
+.reviews .big{font-size:clamp(4rem,11vw,8.5rem);line-height:.9;letter-spacing:-.05em}
+.reviews .btn,.place .open{margin-top:26px}
+
+.place{background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.place .txt{padding:var(--gap) clamp(24px,4vw,64px) var(--gap) max(var(--pad),calc((100vw - 1280px)/2 + var(--pad)))}
+.place p{margin-top:16px;max-width:30em}
+.place iframe{display:block;border:0;width:100%;height:100%;min-height:480px;background:#dfe5e3}
+.open{display:inline-block;font-weight:700}
+
+.contact{padding:var(--gap) 0}
+.tel{display:inline-block;font-weight:750;font-stretch:112%;font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.1;letter-spacing:-.02em;margin-top:22px;white-space:nowrap;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:7px}
+address{font-style:normal;margin-top:24px;overflow-wrap:anywhere}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:grid;gap:6px;font-weight:600;align-content:start}
+.full{grid-column:1/-1}
+input,select,textarea{font:400 1.0625rem/1.4 Archivo,Arial,sans-serif;color:var(--ink);padding:13px 14px;border:1.5px solid #7c868d;border-radius:4px;background:#fff;width:100%}
 textarea{min-height:110px;resize:vertical}
 form .btn{justify-self:start}
-#sent{font-weight:600;min-height:1.6em}
-footer{background:var(--ink);color:#fff;padding:32px 0;font-size:.95rem}
+#sent{font-weight:600}
+#sent:empty{display:none}
+
+footer{background:var(--ink);color:#fff;padding:30px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
 .bar{display:none}
+
+@media(max-width:1000px){
+ .cards{grid-template-columns:1fr 1fr;gap:36px 24px}
+ .cards img{aspect-ratio:4/3}
+}
 @media(max-width:780px){
- nav a:not(.btn){display:none}
- header.wrap{padding-top:18px;padding-bottom:10px}
- .scene .wide{display:none}
- .brand{font-size:1.1rem}
- .scene svg{width:800px;margin-left:calc(50vw - 390px)}
- .rows,.split{grid-template-columns:1fr}
- nav .btn{display:none}
- .bar{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #cfd5d9;z-index:2}
+ nav{display:none}
+ .hero,.place,.two{grid-template-columns:minmax(0,1fr)}
+ .hero .txt{padding:36px var(--pad) 40px}
+ .hero .pic{min-height:0;height:260px}
+ .place .txt{padding:56px var(--pad) 36px}
+ .place iframe{min-height:0;height:400px}
+ .bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:2;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
  .bar .btn{display:block;text-align:center}
- footer{padding-bottom:110px}
+ footer{padding-bottom:112px}
+}
+@media(max-width:520px){
+ .cards,form{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="sample">Sample website for Fox Plumbing &amp; More. Not a live site. Details to be confirmed by the owner.</div>
-<div class="hero" id="top">
- <header class="wrap">
-  <a class="brand" href="#top">Fox Plumbing &amp; More</a>
-  <nav><a href="#services">Services</a><a href="#area">Service area</a><a href="#contact">Contact</a><a class="btn" href="tel:+19312920248">Call (931) 292-0248</a></nav>
- </header>
- <div class="wrap intro">
-  <h1>Plumbing repairs and remodels in Lawrence County</h1>
-  <p>Locally owned, licensed and insured. We handle water heaters, drains and full remodels.</p>
-  <div class="act"><a class="btn" href="tel:+19312920248">Call (931) 292-0248</a><a class="alt" href="https://www.facebook.com/p/Fox-Plumbing-More-61559927008900/">Message us on Facebook</a></div>
- </div>
- <div class="scene"><svg viewBox="0 0 1200 400" role="img" aria-label="Cutaway drawing of a house showing the water heater, sink, tub, toilet and drain pipes">
-<rect y="290" width="1200" height="110" fill="var(--soil)"/><path d="M0 372Q300 352 600 370T1200 364V400H0Z" fill="var(--deep)"/><rect y="286" width="1200" height="8" fill="#5f8a3c"/>
-<path d="M270 112 600 8 930 112Z" fill="var(--ink)"/><rect x="304" y="108" width="592" height="182" fill="#fff"/><rect x="304" y="108" width="592" height="182" fill="none" stroke="var(--ink)" stroke-width="8"/><path d="M448 112V290" stroke="var(--ink)" stroke-width="6"/><path d="M664 112V290" stroke="var(--ink)" stroke-width="6"/>
-<rect x="346" y="166" width="58" height="112" rx="10" fill="var(--accent)"/><rect x="362" y="236" width="26" height="18" rx="3" fill="#fff"/>
-<path d="M388 166V144H638V196" fill="none" stroke="#c8402f" stroke-width="7" stroke-linejoin="round"/><path d="M362 166V130H852V230" fill="none" stroke="#2f7fb8" stroke-width="7" stroke-linejoin="round"/>
-<rect x="478" y="214" width="164" height="10" fill="var(--ink)"/><rect x="486" y="224" width="148" height="62" fill="var(--sky)"/><path d="M560 224V286M572 250h10M540 250h-10" stroke="var(--ink)" stroke-width="3"/><path d="M638 196H604V206" fill="none" stroke="#7d868d" stroke-width="7"/>
-<path d="M692 232H800Q800 278 776 278H716Q692 278 692 232Z" fill="#fff" stroke="var(--ink)" stroke-width="5"/><path d="M704 232V206h16" fill="none" stroke="#7d868d" stroke-width="6"/>
-<rect x="846" y="204" width="28" height="38" rx="3" fill="#fff" stroke="var(--ink)" stroke-width="4"/><path d="M822 244H874Q872 266 856 268V286H838V268Q824 264 822 244Z" fill="#fff" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round"/>
-<path d="M604 224V330M746 280V330M847 286V330M560 330H1200" fill="none" stroke="#f3f3ef" stroke-width="13" stroke-linejoin="round"/>
-<text x="322" y="322" fill="#fff">Water heater</text><text class="wide" x="960" y="318" fill="#fff">Main drain</text>
-</svg>
-</div>
-</div>
+<div class="sample">Sample website for Fox Plumbing &amp; More. Not a live site. Stock photos; details to be confirmed by the owner.</div>
+<header class="wrap" id="top">
+ <a class="brand" href="#top">Fox Plumbing &amp; More</a>
+ <nav><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#area">Where we work</a><a href="#contact">Contact</a><a class="btn" href="tel:+19312920248">Call (931) 292-0248</a></nav>
+</header>
 <main>
+<section class="hero">
+ <div class="txt">
+  <h1>Your plumber<br>in Lawrenceburg</h1>
+  <p>Austin Fox and Fox Plumbing &amp; More take care of repairs, drains, water heaters and bathroom remodels across Lawrence County. Locally owned, licensed and insured.</p>
+  <div class="act"><a class="btn" href="tel:+19312920248">Call (931) 292-0248</a><a href="https://www.facebook.com/p/Fox-Plumbing-More-61559927008900/">Message on Facebook</a></div>
+ </div>
+ <div class="pic"><img src="images/valve.webp" alt="Galvanized water pipe with a red shut-off valve"></div>
+</section>
+
 <section class="services" id="services"><div class="wrap">
- <h2>What we do</h2>
- <dl class="rows"><div><dt>Water heaters</dt><dd>Repairs and replacements when the hot water runs out.</dd></div><div><dt>Drains</dt><dd>Clogged sinks, tubs and main lines cleared.</dd></div><div><dt>Remodels</dt><dd>Plumbing for new kitchens and bathrooms.</dd></div><div><dt>Repairs</dt><dd>Leaks, faucets, toilets and everything in between.</dd></div></dl>
+ <h2>What we can fix or fit</h2>
+ <p>Not sure what's wrong? Call and describe it. You don't need to know the name of the part.</p>
+ <ul class="cards">
+  <li><img src="images/copper.webp" alt="Copper water pipes with red valves" loading="lazy"><h3>Water heaters</h3><p>Repairs and new installations when the hot water runs out.</p></li>
+  <li><img src="images/sink.webp" alt="Farmhouse kitchen sink under a window" loading="lazy"><h3>Drains</h3><p>Slow or blocked sinks, tubs and main lines cleared.</p></li>
+  <li><img src="images/fittings.webp" alt="Copper pipe fittings" loading="lazy"><h3>Leaks and repairs</h3><p>Pipes, faucets, toilets and shut-off valves.</p></li>
+  <li><img src="images/shower.webp" alt="Tiled walk-in shower" loading="lazy"><h3>Bathroom remodels</h3><p>Plumbing for a new shower, tub, vanity or whole bathroom.</p></li>
+ </ul>
 </div></section>
-<section class="help"><div class="wrap split"><div><h2>Got a leak right now?</h2><p>Do these first, then call. They can save your floors.</p></div><ol><li>Turn off the main water valve. It's often near the meter or where the water line enters the house.</li><li>Open the lowest faucet in the house to drain the pipes.</li><li>If the tank may be running dry, switch off the water heater.</li><li>Stay away from water that's near outlets or appliances.</li></ol></div></section>
-<section class="about" id="area"><div class="wrap split">
- <div><h2>Local to Lawrenceburg</h2><p>Fox Plumbing &amp; More is owned and run by Austin Fox.</p></div>
- <ul class="towns"><li>Lawrenceburg</li><li>Lawrence County</li><li>Surrounding areas</li></ul>
+
+<section class="leak"><div class="wrap two">
+ <div><h2>Water where it shouldn't be?</h2><p>Do these first, then call. A few minutes can save a floor.</p><div class="act"><a class="btn" href="tel:+19312920248">Call (931) 292-0248</a></div></div>
+ <ol>
+  <li>Shut the main water valve. It's often near the meter or where the water line enters the house.</li>
+  <li>Open the lowest faucet in the house to drain the pipes.</li>
+  <li>If the water heater's tank may be running dry, switch the heater off.</li>
+  <li>Keep away from water that is near outlets or appliances.</li>
+ </ol>
 </div></section>
-<section class="contact" id="contact"><div class="wrap split">
- <div><h2>Get your plumbing fixed</h2><a class="big" href="tel:+19312920248">(931) 292-0248</a><address>Lawrenceburg, TN 38464<br><a href='mailto:foxplumbinganddrain@gmail.com'>foxplumbinganddrain@gmail.com</a></address></div>
+
+<section class="reviews" id="reviews"><div class="wrap two">
+ <div class="big">100%</div>
+ <div><h2>Recommended by customers on Facebook</h2><p>That's across 25 reviews. Read what neighbors in Lawrence County have said about the work.</p><a class="btn" href="https://www.facebook.com/p/Fox-Plumbing-More-61559927008900/">Read the reviews</a></div>
+</div></section>
+
+<section class="place" id="area">
+ <div class="txt"><h2>Find us in Lawrenceburg</h2><p>We come to you, anywhere in Lawrence County. If you're just outside the county, call and ask.</p><a class="open" href="https://www.google.com/maps/search/?api=1&amp;query=Lawrenceburg%2C+TN+38464">Open in Google Maps</a></div>
+ <iframe title="Google map of Lawrenceburg, Tennessee" src="https://www.google.com/maps?q=Lawrenceburg,+TN+38464&amp;z=11&amp;hl=en&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+</section>
+
+<section class="contact" id="contact"><div class="wrap two">
+ <div><h2>Tell us what's going on</h2><a class="tel" href="tel:+19312920248">(931) 292-0248</a><address>Lawrenceburg, TN 38464<br><a href="mailto:foxplumbinganddrain@gmail.com">foxplumbinganddrain@gmail.com</a></address></div>
  <form id="f">
   <label>Your name<input name="name" autocomplete="name" required></label>
   <label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
-  <label>What do you need?<select name="need"><option>Water heaters</option><option>Drains</option><option>Remodels</option><option>Repairs</option><option>Something else</option></select></label>
-  <label>Anything we should know?<textarea name="note"></textarea></label>
-  <button class="btn">Request a call back</button>
-  <p id="sent" role="status"></p>
+  <label class="full">What do you need?<select name="need"><option>Water heater</option><option>Drain</option><option>Leak or repair</option><option>Bathroom remodel</option><option>Something else</option></select></label>
+  <label class="full">What's happening?<textarea name="note"></textarea></label>
+  <button class="btn full">Request a call back</button>
+  <p id="sent" class="full" role="status"></p>
  </form>
 </div></section>
 </main>
-<footer><div class="wrap"><span>Fox Plumbing &amp; More</span><a href="https://www.facebook.com/p/Fox-Plumbing-More-61559927008900/">Facebook</a><a href="tel:+19312920248">(931) 292-0248</a></div></footer>
+<footer><div class="wrap"><span>Fox Plumbing &amp; More, Lawrenceburg, TN</span><a href="https://www.facebook.com/p/Fox-Plumbing-More-61559927008900/">Facebook</a><a href="tel:+19312920248">(931) 292-0248</a></div></footer>
 <div class="bar"><a class="btn" href="tel:+19312920248">Call (931) 292-0248</a></div>
 <script>
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('sent').textContent='This is a sample, so nothing was sent. On the finished site, this request would go to the owner.'});
